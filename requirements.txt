@@ -1,5 +1,2 @@
-spotipy
-pytube
-yt_dlp
-moviepy
-moviepy.editor
+spotipy>=2.26,<3
+yt-dlp[default]>=2.26.11.12
